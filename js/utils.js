@@ -49,7 +49,7 @@ const THEME_COLORS = [
   ['#F7F4EE', '全站頁面底色'],
 ];
 
-const card = (html, extra = '') => `<div class="bg-surface rounded-2xl border border-stone p-5 sm:p-6 space-y-3 text-sm text-slateInk leading-relaxed ${extra}">${html}</div>`;
+const card = (html, extra = '') => `<div class="bg-surface rounded-2xl border border-stone p-5 sm:p-6 space-y-3 text-sm text-slateInk leading-relaxed mb-5 ${extra}">${html}</div>`;
 const h3 = t => `<h3 class="text-sm font-bold text-navy">${t}</h3>`;
 const fig = (src, cap, cls = '') => `<figure class="space-y-1.5 ${cls}"><img src="${src}" alt="${cap}" loading="lazy" class="block w-full h-auto rounded-xl border border-stone" /><figcaption class="text-xs text-muted">${cap}</figcaption></figure>`;
 const ol = items => `<ol class="list-decimal pl-5 space-y-1">${items.map(t => `<li>${t}</li>`).join('')}</ol>`;

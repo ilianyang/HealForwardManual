@@ -54,7 +54,7 @@ const GROUP_HOME = {
               </div>
             </div>
             <div class="md:col-span-5 rounded-xl border border-stone bg-cream p-4 space-y-2.5 flex flex-col justify-between">
-              <div>
+              <div class="flex justify-between">
                 <span class="text-xs font-bold text-navy block">右半邊（第三篇）</span>
                 <span class="inline-block mt-1 text-[11px] px-2 py-0.5 rounded bg-slateBlue/15 text-slateBlue font-semibold">自動抓取最新文章</span>
               </div>
