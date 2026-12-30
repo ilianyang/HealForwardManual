@@ -2,10 +2,10 @@
 const GROUP_BLOG = { group: '部落格文章教學', chapters: [
   {
     id: 'post-tags',
-    title: '文章 Tag 設定（系統內建）',
-    subtitle: 'Post tags 是系統內建功能，決定文章上方的類別、首頁區塊的內容，以及關鍵字查詢結果。',
+    title: '文章標籤設定（Post Tags）',
+    subtitle: '文章標籤是系統內建功能，決定文章的類別、首頁區塊的內容，以及關鍵字查詢結果。',
     render: () => `
-      ${card('<p><strong>第一個</strong> Post tag 會顯示為文章上方的類別。文章下方的關鍵字按鈕須與 Post tags 同步，請參閱 <button type="button" data-goto="blog-tags" class="text-accent underline">文章關鍵字標籤</button>。</p>', 'border-l-4 border-l-accent')}
+      ${card('<p><strong>文章下方的關鍵字按鈕須與 Post tags 同步，請參閱 <button type="button" data-goto="blog-tags" class="text-accent underline">文章關鍵字標籤</button>。</p>', 'border-l-4 border-l-accent mb-5')}
       ${card(`${h3('一、設定步驟')}<div class="tour" data-tour="tags"></div>
         ${ol(['點選左側選單 <strong>Blog</strong>，於目標文章右側點選設定圖示', '切換至 <strong>Post details</strong> 分頁，找到 <strong>Post tags</strong> 欄位', '直接選取系統中已有的標籤；沒有才輸入名稱並按 Enter 新增。點選標籤旁的 ✕ 可移除', '儲存後重新發布（Republish）文章'])}`)}
       ${card(`${h3('二、使用 Post tags 的首頁區塊')}
