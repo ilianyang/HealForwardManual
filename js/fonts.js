@@ -4,7 +4,7 @@
   function show() { h.className = h.className.replace(/\bwf-loading\b/g, '') + ' wf-inactive'; }
   var t = setTimeout(show, 2000);
   h.className += ' wf-loading';
-  s.src = 'https://use.typekit.net/qul7odk.js';
+  s.src = 'https://use.typekit.net/tox5bwj.js';
   s.async = true;
   s.onload = function () {
     clearTimeout(t);

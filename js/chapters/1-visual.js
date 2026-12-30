@@ -6,11 +6,11 @@ const GROUP_VISUAL = { group: '視覺系統', chapters: [
     subtitle: '本章彙整全站主題字體與各裝置字級規範，供新增或修改頁面時依循，以維持一致的閱讀層級與品牌風格。',
     render: () => `
       ${card(`${h3('一、主題字體（依序套用）')}
-        ${ol([`${code('ten-mincho')} Adobe Fonts <button type="button" id="goto-kit" class="text-accent underline">（已設定完成，Kit ID：qul7odk）</button>`, `${code('Shippori Mincho')} 用於遞補 ten-mincho 缺字及呈現粗體字`, `${code('Noto Serif TC')} 用於遞補繁體中文字元`, `${code('serif')} 系統預設備援字體（fallback）`])}`)}
+        ${ol([`${code('ten-mincho')} Adobe Fonts <button type="button" id="goto-kit" class="text-accent underline">（已設定完成）</button>`, `${code('Shippori Mincho')} 用於遞補 ten-mincho 缺字及呈現粗體字`, `${code('Noto Serif TC')} 用於遞補繁體中文字元`, `${code('serif')} 系統預設備援字體（fallback）`])}`)}
       <div class="bg-surface rounded-2xl border border-stone p-6 space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h3 class="text-sm font-bold text-navy">二、互動式響應式字體預覽器</h3>
+              <h3 class="text-sm font-bold text-navy pb-2">二、互動式響應式字體預覽器</h3>
               <p class="text-xs text-muted">切換裝置斷點，檢視 Display、H1、H2、H3、Sub-L、Body 與 Caption 之尺寸比例。</p>
             </div>
             <div id="bp-switcher" class="inline-flex rounded-xl bg-sand p-1 border border-stone">

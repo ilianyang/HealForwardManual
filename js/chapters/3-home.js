@@ -11,8 +11,8 @@ const GROUP_HOME = { group: '首頁區塊管理', chapters: [
         <div class="bg-surface rounded-2xl border border-stone p-6 space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h3 class="text-sm font-bold text-navy">版面位置對應預覽</h3>
-              <p class="text-xs text-muted">切換檢視桌機／平板版的三卡版面與手機版的垂直排列（1 → 2 → 3）。</p>
+              <h3 class="text-sm font-bold text-navy pb-2">版面位置對應預覽</h3>
+              <p class="text-xs text-muted">切換檢視桌機/平板版的三卡版面與手機版的垂直排列（1 → 2 → 3）。</p>
             </div>
             <div class="inline-flex rounded-xl bg-sand p-1 border border-stone">
               <button type="button" data-gc="desktop" class="gc-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-accent text-white">桌機／平板版</button>

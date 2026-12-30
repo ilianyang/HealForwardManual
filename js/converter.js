@@ -115,7 +115,7 @@ function setupConverter() {
   $('conv-quality').onchange = convert;
 
   // 預設示意圖（更換方式：覆蓋 images/demo.jpg）
-  const demo = 'images/demo.jpg';
+  const demo = 'images/demo.png';
   Promise.all([load(demo), fetch(demo).then(r => r.blob())]).then(async ([img, original]) => {
     const blob = await encode(img, 0, 0.75);
     if (!files.length) compare(demo, URL.createObjectURL(blob), img.naturalWidth / img.naturalHeight, original.size, blob.size);
