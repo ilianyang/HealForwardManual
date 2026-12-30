@@ -36,15 +36,31 @@ const GROUP_BLOG = {
         "文章下方的可點選標籤。由設計師客製樣式與連結，並與系統的 Post tags 搭配運作。",
       render: () => `
       ${card(`${h3("一、架構與邏輯")}
-      ${fig("images/keyword-tags.png", "文章下方的關鍵字按鈕", "max-w-lg")}
-      ${fig("images/post-theme-tag.png", "文章上方的類別")}
-        <div class="rounded-xl border-2 border-accent bg-accentSoft/50 p-4 text-center"><p class="font-bold text-navy">系統 Post tags（後台）</p><p class="text-xs text-muted mt-1">所有分類的資料來源</p></div>
-        <p class="text-center text-accent" aria-hidden="true">↓</p>
-        <div class="flex flex-wrap gap-3"><div class="flex-1 min-w-[10rem] rounded-xl border border-stone bg-cream p-3"><p class="font-bold text-navy">文章上方的類別</p><p class="text-xs text-muted mt-1">自動顯示第一個 Post tag</p></div><div class="flex-1 min-w-[10rem] rounded-xl border border-stone bg-cream p-3"><p class="font-bold text-navy">關鍵字查詢頁面</p><p class="text-xs text-muted mt-1">列出帶有該標籤的文章</p></div></div>
-        <p class="text-center text-accent" aria-hidden="true">↑ 點選後前往查詢頁面</p>
-        <div class="rounded-xl border border-stone bg-surface p-4 text-center"><p class="font-bold text-navy">文章下方的關鍵字按鈕</p><p class="text-xs text-muted mt-1">看得見的標籤，需手動放置，文字與連結由按鈕本身設定</p></div>
-        <p class="rounded-lg bg-accentSoft px-3 py-2"><strong>同步原則：</strong>文章下方放了哪些關鍵字，Post tags 就要選取相同的標籤。按鈕與 Post tags 不會自動同步。</p>
-        `)}
+        <div data-flow>
+          <div class="rounded-xl border border-stone bg-surface p-4 text-center">
+            <p class="font-bold text-navy">文章下方的關鍵字按鈕</p>
+            <p class="text-xs text-muted mt-1">看得見的標籤，需手動放置，文字與連結由按鈕本身設定</p>
+            <div class="mt-4 flex justify-center">
+              <img data-flow-src src="images/keyword-tags.png" alt="文章下方的關鍵字按鈕" class="w-full max-w-2xl h-auto rounded-lg border border-stone" />
+            </div>
+          </div>
+          <div class="h-20" aria-hidden="true"></div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pr-8 sm:pr-0">
+            <div data-flow-to="category" class="w-full rounded-xl border border-stone bg-cream p-4 text-center">
+              <p class="font-bold text-navy">文章上方的類別</p>
+              <p class="text-xs text-muted mt-1">動態更新為下方關鍵字按鈕的第一個</p>
+              <div class="mt-3 flex justify-center">${fig("images/post-theme-tag.png", "文章上方的類別", "w-full max-w-sm")}</div>
+            </div>
+            <div data-flow-to="search" class="w-full rounded-xl border border-stone bg-cream p-4 text-center">
+              <p class="font-bold text-navy">關鍵字查詢頁面</p>
+              <p class="text-xs text-muted mt-1">列出帶有該標籤的文章</p>
+              <p class="mt-2 text-xs">例如：${link("https://www.arthealforward.com/blog-search?searchTerm=" + encodeURIComponent("職涯選擇"), "搜尋「職涯選擇」")}</p>
+              <div class="mt-3 flex justify-center">${fig("images/tag-search-results.jpg", "關鍵字查詢頁面", "w-full max-w-sm")}</div>
+            </div>
+          </div>
+        </div>
+        <p class="rounded-lg bg-accentSoft px-3 py-2"><strong>更新原則：</strong>文章下方的關鍵字按鈕與 Post tags 不會自動同步，兩邊都須手動更新為相同的標籤。</p>
+      `)}
       <div class="rounded-2xl border-2 border-dashed border-accent bg-accentSoft/50 p-5 sm:p-6 space-y-3 text-sm text-slateInk">
         ${h3("Post tags 順序模擬器")}
         <p>請拖曳下方標籤調整順序，檢視文章上方類別的變化。本區僅供示範，不會變更網站內容。</p>
@@ -81,10 +97,7 @@ const GROUP_BLOG = {
         <p><strong>讀者痛點類：</strong>助人工作者、情緒感受、自我覺察、創傷、原生家庭、關係與依附、親子與教養、自我照顧、異鄉生活、跨文化、藝術創作練習、職涯選擇</p>
         <p><strong>Major Themes: </strong>Art Therapy, Mental Health, Self Growth, Guest Column</p>
         <p><strong>Reader Pain Points: </strong>Helping Professionals, Emotional Landscapes, Self-Awareness, Trauma & Healing, Family of Origin, Relationships and Attachment, Parenting, Self-Care, Life Abroad, Cross-Cultural, Art Prompts, Career Transitions</p>
-        `)}
-      ${card(`${h3("五、關鍵字查詢頁面")}<p>讀者點選文章下方的關鍵字後，將開啟該關鍵字的搜尋結果頁，列出所有相關文章。</p>
-        <p>例如：${link("https://www.arthealforward.com/blog-search?searchTerm=" + encodeURIComponent("職涯選擇"), "搜尋「職涯選擇」")}</p>
-        ${fig("images/tag-search-results.jpg", "關鍵字查詢頁面")}`)}`,
+        `)}`,
     },
     {
       id: "duda-faq",
