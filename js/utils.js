@@ -45,8 +45,8 @@ const THEME_COLORS = [
   ['#727171', '次要標籤、輔助強調'],
   ['#34312C2E', '裝飾線條、邊框點綴'],
   ['#ED6822', '主要按鈕（CTA）'],
-  ['#B87A5D', '輔助強調、狀態提示'],
   ['#F18846', '連結、重點標示'],
+  ['#B87A5D', '輔助強調、狀態提示'],
 ];
 
 const card = (html, extra = '') => `<div class="bg-surface rounded-2xl border border-stone p-5 sm:p-6 space-y-3 text-sm text-slateInk leading-relaxed mb-5 ${extra}">${html}</div>`;
