@@ -1,5 +1,5 @@
 // 章節清單、側欄與換頁
-const MANUAL_GROUPS = [GROUP_VISUAL, GROUP_IMAGES, GROUP_HOME, GROUP_BLOG, GROUP_MEDIA];
+const MANUAL_GROUPS = [GROUP_VISUAL, GROUP_IMAGES, GROUP_HOME, GROUP_BLOG, GROUP_MEDIA, GROUP_FORM];
 
 function escapeHtml(str) {
   return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

@@ -36,7 +36,7 @@ grid.querySelectorAll('[data-base]').forEach(box => {
   const inputs = [...box.querySelectorAll('input')];
   const label = box.querySelector('[data-hex]'), chip = box.querySelector('[data-chip]');
   const update = () => {
-    const hex = '#' + inputs.map(i => Number(i.value).toString(16).padStart(2, '0')).join('').toUpperCase();
+    const hex = '#' + inputs.map(i => Number(i.value).toString(16).padStart(2, '0')).join('').toUpperCase() + base.slice(7);
     label.textContent = hex;
     chip.style.background = hex;
     inputs.forEach(i => i.nextElementSibling.textContent = i.value);

@@ -144,3 +144,11 @@ const GROUP_BLOG = {
     },
   ],
 };
+GROUP_BLOG.chapters.push({
+  id: 'article-layout',
+  title: '文章排序與版面確認',
+  subtitle: '調整部落格文章的排列順序，並確認電腦版文章版面。',
+  render: () => `
+    ${card(`${h3('一、調整文章順序')}<p>部落格文章的排列順序，透過調整文章的<strong>發布日期</strong>進行設定。</p>`)}
+    ${card(`${h3('二、電腦版右側區塊高度')}<p>請確認文章頁（電腦版）右側 Section 的 ${code('Min. Height')} 設定為 ${code('0px')}。</p>`)}`
+});

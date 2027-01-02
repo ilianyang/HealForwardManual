@@ -39,14 +39,14 @@ function fallbackCopy(text) {
   document.body.removeChild(ta);
 }
 
-// [色號, 使用處]　← 修改色票請改這裡
+// [色號, 使用處]
 const THEME_COLORS = [
-  ['#2C3342', '標題與主要文字、深色區塊底色'],
-  ['#D96B27', '主要按鈕（CTA）、連結、重點標示'],
-  ['#4D6D8A', '次要標籤、輔助強調'],
-  ['#5C6755', '輔助強調、狀態提示'],
-  ['#B68365', '裝飾線條、邊框點綴'],
-  ['#F7F4EE', '全站頁面底色'],
+  ['#363747', '標題與主要文字'],
+  ['#727171', '次要標籤、輔助強調'],
+  ['#34312C2E', '裝飾線條、邊框點綴'],
+  ['#ED6822', '主要按鈕（CTA）'],
+  ['#B87A5D', '輔助強調、狀態提示'],
+  ['#F18846', '連結、重點標示'],
 ];
 
 const card = (html, extra = '') => `<div class="bg-surface rounded-2xl border border-stone p-5 sm:p-6 space-y-3 text-sm text-slateInk leading-relaxed mb-5 ${extra}">${html}</div>`;
